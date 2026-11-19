@@ -3,7 +3,7 @@
 
 ✉️ [konstantin.bv@outlook.com](mailto:konstantin.bv@outlook.com)
 📱 +7 (926) 264-43-96 - WhatsApp or Telegram are welcome
-🏠 Moscow, Russia, planning relocation to Belgrade, Serbia, remote work option is preferred
+🏠 Moscow, Russia, ready for relocation, remote work option is preferred
 
 # About me
 ---
