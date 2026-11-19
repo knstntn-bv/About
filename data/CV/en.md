@@ -3,7 +3,7 @@
 
 ✉️ [konstantin.bv@outlook.com](mailto:konstantin.bv@outlook.com)
 📱 +7 (926) 264-43-96 - WhatsApp or Telegram are welcome
-🏠 Moscow, Russia, planning relocation to Belgrade, Serbia, remote work option is preferred
+🏠 Moscow, Russia, ready to relocate to Belgrade, Serbia, remote work option is preferred
 
 # About me
 ---
@@ -76,7 +76,7 @@ Team: 10 people – analyst, UX designer, frontend/backend devs, QA, with ad-hoc
 ## Head of Mobile Products
 ### Globus Hypermarkets
 
-Sep _2015 - Aug 2021_
+_Sep 2015 - Aug 2021_
 
 B2C Customer mobile app (500K MAU)
 [www.globus.ru/service/app/](https://www.globus.ru/service/app/)
@@ -102,7 +102,7 @@ Achievements:
 ## Analyst
 ### HeadHunter
 
-Sep _2013 - Feb 2015_
+_Sep 2013 - Feb 2015_
 
 B2C/B2B, Job portal
 [hh.ru](http://hh.ru)
