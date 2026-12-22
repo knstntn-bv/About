@@ -1,8 +1,10 @@
 :root {
+  --red-dark: #c44040;
+  --red-light: #7F0000;
   --bg: #110e0e;
   --text: #f6f3f1;
   --muted: #a39c98;
-  --red: #ce645a;
+  --red: var(--red-dark);
   --on-red: #1a1210;
   --line: rgba(246, 243, 241, 0.14);
   --portrait: #1c1818;
@@ -14,7 +16,7 @@ html[data-theme="light"] {
   --bg: #f7f4f1;
   --text: #1c1614;
   --muted: #6e6560;
-  --red: #964940;
+  --red: var(--red-light);
   --on-red: #fff;
   --line: rgba(28, 22, 20, 0.12);
   --portrait: #e6e0dc;
@@ -26,7 +28,7 @@ html[data-theme="light"] {
     --bg: #f7f4f1;
     --text: #1c1614;
     --muted: #6e6560;
-    --red: #964940;
+    --red: var(--red-light);
     --on-red: #fff;
     --line: rgba(28, 22, 20, 0.12);
     --portrait: #e6e0dc;
@@ -644,7 +646,7 @@ html[data-theme="light"] .theme-toggle .to-dark { display: inline; }
   .cv-role,
   .entry-titles h3,
   .entry-body li::marker {
-    color: #964940;
+    color: var(--red-light);
   }
 
   .cv-contacts,
